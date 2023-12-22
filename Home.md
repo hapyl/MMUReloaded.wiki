@@ -1,3 +1,3 @@
 # Welcome to the MMUReloaded wiki!
 
-### [Commands](Commands)
+### [Commands](commands/Commands.md)
