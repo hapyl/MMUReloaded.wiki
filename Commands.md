@@ -80,7 +80,7 @@ Arguments:
 - `spigot`: Generates 6 coordinates separated by a comma. *Follows the corner pattern.*
 
 Screenshots:
-![Bounding box](img%2Fbb.png)
+![Bounding Box](https://i.imgur.com/sCUR5Ul.png)
 
 ---
 
@@ -128,7 +128,7 @@ Additional information:
 - `pi`: Will be replaced with ```Math.PI```.
 - `e`: Will be replaced with ```Math.E```.
 
-![Calc example](img%2Fcalc.png)
+![Calculate](https://i.imgur.com/XB4FVgu.png)
 
 ---
 
@@ -150,8 +150,8 @@ Arguments:
 
 > /candle
 
-![candle_gui.png](candle_gui.png)
-![Read candle next to the white candle](img%2Fcandle_placed.png)
+![Candle GUI](https://i.imgur.com/wIXsP1y.png)
+![Red candle next to the white candle](https://i.imgur.com/KAvztui.png)
 
 ---
 
@@ -187,7 +187,7 @@ Aliases:
 - `preview`
 - `cbp`
 
-*See*: [Command Block Preview Feature](../cbp/Command%20Block%20Preview.md).
+*See*: [Command Block Preview Feature](https://github.com/hapyl/MMUReloaded/wiki/Command-Block-Preview).
 
 ---
 
@@ -234,7 +234,7 @@ Aliases:
 - `stand`
 - `es`
 
-*See*: [Armor Stand Editor Feature](../stand_editor/Armor%20Stand%20Editor.md)
+*See*: [Armor Stand Editor Feature](https://github.com/hapyl/MMUReloaded/wiki/Armor-Stand-Editor)
 
 ---
 
@@ -309,7 +309,7 @@ Arguments:
 
 > /game &lt;game&gt;
 
-*See*: [Games](games)
+*See*: [Games (Soon!)]()
 
 ---
 
@@ -371,23 +371,23 @@ Modifiers:
         - Multiple lines can be separated by a `,`.
         - Examples:
             - `lore(First line, &bSecond line,, /\ Empty Line)`
-            - ![i_lore.png](i_lore.png)
+            - ![Lore](https://i.imgur.com/CQ7Of4l.png)
     - `name`:
         - Changes the item's name.
         - Examples:
             - `name(&6dor)`
-            - ![dor.png](dor.png)
+            - ![Name](https://i.imgur.com/dB9ipij.png)
     - `nbt`:
         - Modifies the items `tag` nbt.
         - Examples:
             - `nbt(CustomId: "id", List: [1, 2, 3])`
-            - ![i_nbt.png](i_nbt.png)
+            - ![Nbt](https://i.imgur.com/3oDTevq.png)
     - `smart`:
         - Adds smart lore to the item.
         - Smart lore wraps lines automatically.
         - Examples:
             - `smart(Sets the smart lore to an item. Smart lore is so smart, it will wrap automatically.)`
-            - ![i_smart.png](i_smart.png)
+            - ![Smart Lore](https://i.imgur.com/OGUkD2t.png)
 
 ---
 
@@ -403,7 +403,7 @@ Aliases:
 - `createItem`
 - `create`
 
-*See*: [Item Creator Feature](feature/item_creator.md)
+*See*: [Item Creator Feature (Soon!)]()
 
 ---
 
@@ -413,7 +413,7 @@ Aliases:
 
 > /los
 
-![los.png](los.png)
+![Los](https://i.imgur.com/Dac0uuc.png)
 
 ---
 
@@ -503,7 +503,7 @@ Arguments:
 - `[]`: Opens your own inventory.
 - `player`: Opens an inventory of the given player.
 
-![invsee.png](invsee.png)
+![Invsee](https://i.imgur.com/RSuXNhj.png)
 
 ---
 
@@ -646,7 +646,7 @@ Aliases:
 
 Cooldown: **2s**
 
-![A dive rolled a 5.](roll5.png) ![A dice rolled a 6.](roll6.png)
+![A die rolled 5](https://i.imgur.com/fF4GQdG.png) ![A die rolled 6](https://i.imgur.com/gH93hvb.png)
 
 ---
 
@@ -662,7 +662,7 @@ Arguments:
 
 - `query`: Query to search for.
 
-![Materials matching stone query.](search.png)
+![Search](https://i.imgur.com/JhNUniK.png)
 
 ---
 
@@ -747,7 +747,7 @@ Aliases:
 - `special`
 - `blocks`
 
-*See*: [Special Blocks Feature](../special/Special%20Blocks.md)
+*See*: [Special Blocks Feature](https://github.com/hapyl/MMUReloaded/wiki/Special-Blocks)
 
 ---
 
@@ -778,7 +778,7 @@ State changer allows manipulating blocks, just like the debug stick, but better.
 
 There are a **lot** of blocks, and a lot of them have different block data, here's an example of a Slab:
 
-![changer.png](changer.png)
+![State Changer GUI](https://i.imgur.com/ZgwJZLl.png)
 
 ---
 
@@ -802,7 +802,7 @@ Arguments:
 
 > /trim [pattern] [material]
 
-*See*: [Trim Editor Feature](../trim/Trim%20Editor.md)
+*See*: [Trim Editor Feature](https://github.com/hapyl/MMUReloaded/wiki/Trim-Editor)
 
 Arguments:
 

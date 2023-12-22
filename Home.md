@@ -1,3 +1,7 @@
 # Welcome to the MMUReloaded wiki!
 
-### [Commands](commands/Commands.md)
+### List of most available commands.
+
+[Click here!](Commands.md)
+
+### Features:
