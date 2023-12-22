@@ -4,7 +4,7 @@
 
 ### Main GUI
 
-![main.png](../img/special/main.png)
+![main.png](main.png)
 
 ---
 
@@ -13,13 +13,13 @@
 Contains nature blocks, like flowers and grass. For double flower/grass, there are both lower part (stem) and upper
 part (flower).
 
-![Natuge GUI](../img/special/nature.png)
+![Natuge GUI](nature.png)
 
-![nature_placed.png](../img/special/nature_placed.png)
+![nature_placed.png](nature_placed.png)
 
 This allows placing a blocks in a unique way, as an example:
 
-![nature_example.png](../img/special/nature_example.png)
+![nature_example.png](nature_example.png)
 
 ---
 
@@ -27,13 +27,13 @@ This allows placing a blocks in a unique way, as an example:
 
 Contains all door blocks, both lower and upper parts.
 
-![Doors GUI](../img/special/doors.png)
+![Doors GUI](doors.png)
 
-![Door Placed](../img/special/doors_placed.png)
+![Door Placed](doors_placed.png)
 
 Some doors have a unique top or bottom texture, which allows for a pretty block, as example:
 
-![Doors Example](../img/special/doors_example.png)
+![Doors Example](doors_example.png)
 
 ---
 
@@ -41,9 +41,9 @@ Some doors have a unique top or bottom texture, which allows for a pretty block,
 
 Contains all layers of snow.
 
-![Snow GUI](../img/special/snow.png)
+![Snow GUI](snow.png)
 
-![Snow Placed](../img/special/snow_placed.png)
+![Snow Placed](snow_placed.png)
 
 ---
 
@@ -51,12 +51,12 @@ Contains all layers of snow.
 
 Contains all layers of water and lava.
 
-![water.png](../img/special/water.png)
+![water.png](water.png)
 
-![lava.png](../img/special/lava.png)
+![lava.png](lava.png)
 
-![water_placed.png](../img/special/water_placed.png)
+![water_placed.png](water_placed.png)
 
-![lava_placed.png](../img/special/lava_placed.png)
+![lava_placed.png](lava_placed.png)
 
 ---

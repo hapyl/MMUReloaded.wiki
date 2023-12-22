@@ -4,11 +4,11 @@
 
 `Sneak Right Clicking` in **creative** at an **armor stand** will open the editor.
 
-*See*: [Armor Stand Editor Command](../commands.md#armor-stand-editor)
+*See*: [Armor Stand Editor Command](../Commands#armor-stand-editor)
 
 ### Editor GUI:
 
-![Editor GUI](./img/stand_editor/main.png)
+![Editor GUI](main.png)
 
 ---
 
@@ -34,7 +34,7 @@ The right side of the editor is where you can modify stand's pose.
 
 *The values are in degrees.*
 
-![pose.png](../img/stand_editor/pose.png)
+![pose.png](pose.png)
 
 You can also use `Beetroot Seeds` as an adjustment item!
 
@@ -47,8 +47,8 @@ If you wish to save and apply the data to another armor stand, this feature is f
 To save, hover the `Save Loadout` item and press the keyboard button `1-9` to save to that slot!
 To load, hover the `Load Loadout` item and press the keyboard button `1-9` to load from that slot!
 
-![save.png](../img/stand_editor/save.png)
-![load.png](../img/stand_editor/load.png)
+![save.png](save.png)
+![load.png](load.png)
 
 **Keep in mind that loadouts aren't persistent on reloads!**
 
@@ -61,13 +61,13 @@ To rename the armor stand, use the `Custom Name` item.
 * Left Clicking allows changing the custom name.
 * Right Click allows clearing the custom name.
 
-![Custom Name Button](../img/stand_editor/name.png)
+![Custom Name Button](name.png)
 
 *Changes the name to*: 'New Name Red and **bold**'.
-![Set Name Pop out](../img/stand_editor/new_name.png)
+![Set Name Pop out](new_name.png)
 
 To toggle name visibility, use the `Custom Name Visibility` item.
-![name_vis.png](../img/stand_editor/name_vis.png)
+![name_vis.png](name_vis.png)
 
 ---
 
@@ -75,7 +75,7 @@ To toggle name visibility, use the `Custom Name Visibility` item.
 
 There is a helper item `Scoreboard Tags` that will display all the scoreboard tags this armor stand has.
 
-![tags.png](../img/stand_editor/tags.png)
+![tags.png](tags.png)
 
 ---
 
@@ -88,7 +88,7 @@ To rotate the stand around, use the `Rotate` button.
 * `Right Click` to rotate counter-clockwise by 1 degree.
     * `Sneak Right Click` to rotate by 10 degrees.
 
-![rotate.png](../img/stand_editor/rotate.png)
+![rotate.png](rotate.png)
 
 ---
 
@@ -96,7 +96,7 @@ To rotate the stand around, use the `Rotate` button.
 
 Enter `Move Mode` by clicking `Enter Move Mode` item.
 
-![move.png](../img/stand_editor/move.png)
+![move.png](move.png)
 
 In this mode, you will physically move the armor stand around:
 
@@ -117,7 +117,7 @@ In this mode, you will physically move the armor stand around:
 
 Toggle disabled slots by clicking `Disabled Slots` item.
 
-![slots.png](../img/stand_editor/slots.png)
+![slots.png](slots.png)
 
 If the slots are disabled, no item can be put or removed from the armor stand when clicking on it.
 
@@ -127,7 +127,7 @@ If the slots are disabled, no item can be put or removed from the armor stand wh
 
 Toggle arms by clicking `Snow Arms` item.
 
-![arms_cool.png](../img/stand_editor/arms_cool.png)
+![arms_cool.png](arms_cool.png)
 
 ---
 
@@ -135,7 +135,7 @@ Toggle arms by clicking `Snow Arms` item.
 
 Toggle visibility by clicking `Visibility` item.
 
-![vis.png](../img/stand_editor/vis.png)
+![vis.png](vis.png)
 
 ---
 
@@ -143,7 +143,7 @@ Toggle visibility by clicking `Visibility` item.
 
 Toggle gravity by clicking `Gravity` item.
 
-![gravity.png](../img/stand_editor/gravity.png)
+![gravity.png](gravity.png)
 
 ---
 
@@ -151,7 +151,7 @@ Toggle gravity by clicking `Gravity` item.
 
 Toggle invulnerability by clicking `Invulnerable` item.
 
-![invul.png](../img/stand_editor/invul.png)
+![invul.png](invul.png)
 
 *Invulnerable armor stands can only be removed using /kill (or /delete)*
 
@@ -161,7 +161,7 @@ Toggle invulnerability by clicking `Invulnerable` item.
 
 Toggle glowing by clicking `Glowing` item.
 
-![glowing.png](../img/stand_editor/glowing.png)
+![glowing.png](glowing.png)
 
 To change glowing color, you must add the armor stand to a team.
 
@@ -171,7 +171,7 @@ To change glowing color, you must add the armor stand to a team.
 
 Toggle size by clicking `Small` item.
 
-![smol.png](../img/stand_editor/smol.png)
+![smol.png](smol.png)
 
 ---
 
@@ -179,7 +179,7 @@ Toggle size by clicking `Small` item.
 
 Toggle marker by clicking `Marker` item.
 
-![marker.png](../img/stand_editor/marker.png)
+![marker.png](marker.png)
 
 Marker armor stand has 1 pixel hit box, which makes it impossible to click or destroy.
 
@@ -193,6 +193,6 @@ This also means you cannot edit it by clicking on it. You must use `/editstand` 
 
 Toggle base plate by clicking `Base Plate` item.
 
-![base.png](../img/stand_editor/base.png)
+![base.png](base.png)
 
 ---

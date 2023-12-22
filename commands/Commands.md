@@ -150,7 +150,7 @@ Arguments:
 
 > /candle
 
-![candle_gui.png](img/candle_gui.png)
+![candle_gui.png](candle_gui.png)
 ![Read candle next to the white candle](img%2Fcandle_placed.png)
 
 ---
@@ -187,7 +187,7 @@ Aliases:
 - `preview`
 - `cbp`
 
-*See*: [Command Block Preview Feature](feature/command_block_preview.md).
+*See*: [Command Block Preview Feature](../cbp/Command%20Block%20Preview.md).
 
 ---
 
@@ -234,7 +234,7 @@ Aliases:
 - `stand`
 - `es`
 
-*See*: [Armor Stand Editor Feature](feature/armor_stand_editor.md)
+*See*: [Armor Stand Editor Feature](../stand_editor/Armor%20Stand%20Editor.md)
 
 ---
 
@@ -371,23 +371,23 @@ Modifiers:
         - Multiple lines can be separated by a `,`.
         - Examples:
             - `lore(First line, &bSecond line,, /\ Empty Line)`
-            - ![i_lore.png](img/i_lore.png)
+            - ![i_lore.png](i_lore.png)
     - `name`:
         - Changes the item's name.
         - Examples:
             - `name(&6dor)`
-            - ![dor.png](img/dor.png)
+            - ![dor.png](dor.png)
     - `nbt`:
         - Modifies the items `tag` nbt.
         - Examples:
             - `nbt(CustomId: "id", List: [1, 2, 3])`
-            - ![i_nbt.png](img/i_nbt.png)
+            - ![i_nbt.png](i_nbt.png)
     - `smart`:
         - Adds smart lore to the item.
         - Smart lore wraps lines automatically.
         - Examples:
             - `smart(Sets the smart lore to an item. Smart lore is so smart, it will wrap automatically.)`
-            - ![i_smart.png](img/i_smart.png)
+            - ![i_smart.png](i_smart.png)
 
 ---
 
@@ -413,7 +413,7 @@ Aliases:
 
 > /los
 
-![los.png](img/los.png)
+![los.png](los.png)
 
 ---
 
@@ -503,7 +503,7 @@ Arguments:
 - `[]`: Opens your own inventory.
 - `player`: Opens an inventory of the given player.
 
-![invsee.png](img/invsee.png)
+![invsee.png](invsee.png)
 
 ---
 
@@ -646,7 +646,7 @@ Aliases:
 
 Cooldown: **2s**
 
-![A dive rolled a 5.](img/roll5.png) ![A dice rolled a 6.](img/roll6.png)
+![A dive rolled a 5.](roll5.png) ![A dice rolled a 6.](roll6.png)
 
 ---
 
@@ -662,7 +662,7 @@ Arguments:
 
 - `query`: Query to search for.
 
-![Materials matching stone query.](img/search.png)
+![Materials matching stone query.](search.png)
 
 ---
 
@@ -747,7 +747,7 @@ Aliases:
 - `special`
 - `blocks`
 
-*See*: [Special Blocks Feature](feature/special_blocks.md)
+*See*: [Special Blocks Feature](../special/Special%20Blocks.md)
 
 ---
 
@@ -778,7 +778,7 @@ State changer allows manipulating blocks, just like the debug stick, but better.
 
 There are a **lot** of blocks, and a lot of them have different block data, here's an example of a Slab:
 
-![changer.png](img/changer.png)
+![changer.png](changer.png)
 
 ---
 
@@ -802,7 +802,7 @@ Arguments:
 
 > /trim [pattern] [material]
 
-*See*: [Trim Editor Feature](feature/trim_editor.md)
+*See*: [Trim Editor Feature](../trim/Trim%20Editor.md)
 
 Arguments:
 

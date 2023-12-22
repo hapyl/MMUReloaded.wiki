@@ -2,7 +2,7 @@
 
 ###### Allows previewing command block commands and their status.
 
-*See*: [Command Block Preview Command](../commands.md#command-block-preview).
+*See*: [Command Block Preview Command](../commands/Commands.md#command-block-preview).
 
 Looking at a command block will display:
 
@@ -13,13 +13,13 @@ Looking at a command block will display:
 Screenshots:
 
 *Disabled Empty Command block:*
-![Empty Command Block](..%2Fimg%2Fcbp_empty.png)
+![cbp_empty.png](cbp_empty.png)
 
 *Enabled Command Block with a command:*
-![cbp_2.png](..%2Fimg%2Fcbp_2.png)
+![cbp_2.png](cbp_2.png)
 
 *Enabled Repeating Command Block with a command:*
-![cbp_3.png](..%2Fimg%2Fcbp_3.png)
+![cbp_3.png](cbp_3.png)
 
 *Enabled Command Block with command that does not fit the actionbar:*
-![cbp_4.png](..%2Fimg%2Fcbp_4.png)
+![cbp_4.png](cbp_4.png)
