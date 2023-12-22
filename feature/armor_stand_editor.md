@@ -8,7 +8,7 @@
 
 ### Editor GUI:
 
-![Editor GUI](../img/stand_editor/main.png)
+![Editor GUI](./img/stand_editor/main.png)
 
 ---
 
