@@ -8,7 +8,8 @@
 
 ### Editor GUI:
 
-![Editor GUI](main.png)
+![main](https://github.com/hapyl/MMUReloaded/assets/23381135/6c427e7e-0914-4df8-bc27-56e0a45a889b)
+
 
 ---
 
