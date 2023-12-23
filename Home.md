@@ -2,6 +2,6 @@
 
 ### List of most available commands.
 
-[Click here!](Commands.md)
+[Click here!](https://github.com/hapyl/MMUReloaded/wiki/Commands)
 
 ### Features:
